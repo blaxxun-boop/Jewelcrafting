@@ -350,6 +350,7 @@
         <EmbeddedResource Include="translations\English.yml"/>
         <EmbeddedResource Include="translations\Korean.yml"/>
         <EmbeddedResource Include="translations\Russian.yml"/>
+        <EmbeddedResource Include="translations\Ukrainian.yml"/>
         <EmbeddedResource Include="translations\Spanish.yml"/>
         <EmbeddedResource Include="Effects\Jewelcrafting.Groups.yml"/>
         <EmbeddedResource Include="Effects\Jewelcrafting.Sockets.yml"/>
